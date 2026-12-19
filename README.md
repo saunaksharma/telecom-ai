@@ -2,6 +2,8 @@
 
 A RAG-based (Retrieval-Augmented Generation) telecom support chatbot built with Ollama, FAISS, and Streamlit. Ask natural language questions about telecom topics and get answers grounded in your own data.
 
+A student project, not affiliated with Airtel. The LLM, embeddings and vector index all run locally.
+
 ---
 
 ## How It Works
